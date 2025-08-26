@@ -84,7 +84,7 @@ public class TanishaSahu {
 
 <div align="center">
   <a href="https://github.com/ta9isha">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ta9isha&repo=sudoku-java&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ta9isha&repo=sudoku&theme=tokyonight&hide_border=true" />
   </a>
 </div>
 
